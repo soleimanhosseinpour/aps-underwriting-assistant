@@ -1,0 +1,24 @@
+# Triage rules: route a case to the right underwriting queue.
+# This is NOT a risk decision or a rating. It only says how much expert attention
+# the file needs. Underwriters can edit these rules without touching code.
+#
+# A case gets the highest level whose rule matches. Every match is listed as a reason.
+reference_year: 2026
+
+complex:
+  impairments_any: [cad, myocardial_infarction, stroke, ckd, hepatitis_c, alcohol_use_disorder, diabetes_t1]
+  recent_cancer_years: 5          # any cancer diagnosed within N years
+  labs_max:
+    hba1c: 9.0                    # max HbA1c >= 9.0 %
+  impairment_count_at_least: 4
+
+moderate:
+  impairments_any: [diabetes_t2, atrial_fibrillation, copd, sleep_apnea, depression]
+  any_cancer: true                # cancer older than the "recent" window
+  labs_max:
+    systolic_bp: 150
+    bmi: 35
+  smoker: [current]
+  impairment_count_at_least: 2
+
+# everything else (e.g. controlled hypertension, hyperlipidemia, asthma, anxiety) -> simple

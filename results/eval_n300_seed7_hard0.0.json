@@ -1,0 +1,97 @@
+{
+ "lexicon_naive": {
+  "n_docs": 300,
+  "precision": 0.36583725622057833,
+  "recall": 1.0,
+  "f1": 0.535696701132447,
+  "distractor_error_rate": 1.0,
+  "status_accuracy": 0.8694852941176471,
+  "page_accuracy": 1.0,
+  "lab_accuracy": {
+   "hba1c": 1.0,
+   "systolic_bp": 1.0,
+   "bmi": 1.0
+  },
+  "smoker_accuracy": 1.0,
+  "triage_accuracy": 0.42,
+  "under_triage_rate": 0.0,
+  "triage_confusion": {
+   "complex->complex": 121,
+   "moderate->complex": 106,
+   "moderate->moderate": 5,
+   "simple->complex": 66,
+   "simple->moderate": 2
+  },
+  "per_code_f1": {
+   "alcohol_use_disorder": 0.20618556701030927,
+   "anxiety": 0.7547169811320755,
+   "asthma": 0.65,
+   "atrial_fibrillation": 0.35294117647058826,
+   "breast_cancer": 0.19469026548672566,
+   "cad": 0.7289719626168224,
+   "ckd": 0.5172413793103449,
+   "colon_cancer": 0.18181818181818182,
+   "copd": 0.4,
+   "depression": 0.6966292134831461,
+   "diabetes_t1": 0.23076923076923078,
+   "diabetes_t2": 0.6881720430107527,
+   "hepatitis_c": 0.058823529411764705,
+   "hyperlipidemia": 0.8051948051948052,
+   "hypertension": 0.9,
+   "melanoma": 0.425531914893617,
+   "myocardial_infarction": 0.3130434782608696,
+   "obesity": 0.7627118644067796,
+   "prostate_cancer": 0.25882352941176473,
+   "sleep_apnea": 0.7608695652173914,
+   "stroke": 0.19642857142857142
+  },
+  "seconds_per_doc": 0.0016118606366664304
+ },
+ "lexicon_negex": {
+  "n_docs": 300,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "distractor_error_rate": 0.0,
+  "status_accuracy": 1.0,
+  "page_accuracy": 1.0,
+  "lab_accuracy": {
+   "hba1c": 1.0,
+   "systolic_bp": 1.0,
+   "bmi": 1.0
+  },
+  "smoker_accuracy": 1.0,
+  "triage_accuracy": 0.95,
+  "under_triage_rate": 0.0,
+  "triage_confusion": {
+   "complex->complex": 121,
+   "moderate->complex": 15,
+   "moderate->moderate": 96,
+   "simple->simple": 68
+  },
+  "per_code_f1": {
+   "alcohol_use_disorder": 1.0,
+   "anxiety": 1.0,
+   "asthma": 1.0,
+   "atrial_fibrillation": 1.0,
+   "breast_cancer": 1.0,
+   "cad": 1.0,
+   "ckd": 1.0,
+   "colon_cancer": 1.0,
+   "copd": 1.0,
+   "depression": 1.0,
+   "diabetes_t1": 1.0,
+   "diabetes_t2": 1.0,
+   "hepatitis_c": 1.0,
+   "hyperlipidemia": 1.0,
+   "hypertension": 1.0,
+   "melanoma": 1.0,
+   "myocardial_infarction": 1.0,
+   "obesity": 1.0,
+   "prostate_cancer": 1.0,
+   "sleep_apnea": 1.0,
+   "stroke": 1.0
+  },
+  "seconds_per_doc": 0.0015516279633334307
+ }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apsassist"
+version = "0.1.0"
+description = "APS medical-record assistant for life underwriting: impairment extraction with page evidence and triage"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2", "pyyaml>=6", "pypdf>=4", "google-genai>=1.0"]
+
+[project.optional-dependencies]
+local = ["openai>=1.40"]
+dev = ["pytest>=8", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+apsassist = ["rules.yaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
